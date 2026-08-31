@@ -1,0 +1,150 @@
+/* reset geral, isso tira as margem doida que o navegador coloca sozinho e ajeita o box-sizing pra medida n bugar */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* fonte e cor padrao usada no site inteiro */
+body {
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.topo {
+  background-color: #f7c8d9;
+}
+
+/* flex pra deixar o logo de um lado e o menu do outro lado */
+.topo-conteudo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+  flex-wrap: wrap;
+}
+
+nav a {
+  margin-left: 15px;
+  text-decoration: none;
+  color: #333;
+}
+
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.hero h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.botao {
+  display: inline-block;
+  background-color: #d16b95;
+  color: #fff;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 5px;
+  text-decoration: none;
+  margin-top: 15px;
+  cursor: pointer;
+}
+
+section {
+  padding: 50px 0;
+}
+
+.sobre,
+.contato {
+  background-color: #fff;
+}
+
+.servicos,
+.vantagens {
+  background-color: #fdf2f6;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+/* flex pra colocar os card lado a lado, o gap é so o espacinho entre eles */
+.lista-servicos,
+.lista-vantagens {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.card,
+.card-vantagem {
+  background-color: #fff;
+  border: 1px solid #eee;
+  padding: 20px;
+  width: 220px;
+  text-align: center;
+}
+
+/* flex-direction column deixa os campo do formulario um embaixo do outro */
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+label {
+  margin-top: 10px;
+  margin-bottom: 5px;
+}
+
+input,
+textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-family: Arial, sans-serif;
+}
+
+textarea {
+  min-height: 100px;
+}
+
+.rodape {
+  background-color: #333;
+  color: #fff;
+  text-align: center;
+  padding: 20px 0;
+}
+
+.rodape p {
+  margin: 5px 0;
+}
+
+/* parte responsiva, breakpoint de 768px, dps disso empilha td pq celular é mais estreito */
+@media (max-width: 768px) {
+  .topo-conteudo {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav a {
+    margin: 5px;
+  }
+
+  .lista-servicos,
+  .lista-vantagens {
+    flex-direction: column;
+    align-items: center;
+  }
+}
